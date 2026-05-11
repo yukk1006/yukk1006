@@ -8,4 +8,4 @@ Hi, I'm Hyunchang YUK 👋
 🚀 Interests
 - Web Development
 - Frontend Engineering
-- Building user-friendly and intuitive applications
+- Fullstack
